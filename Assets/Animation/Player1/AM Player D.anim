@@ -1,0 +1,194 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!74 &7400000
+AnimationClip:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: AM Player D
+  serializedVersion: 6
+  m_Legacy: 0
+  m_Compressed: 0
+  m_UseHighQualityCurve: 1
+  m_RotationCurves: []
+  m_CompressedRotationCurves: []
+  m_EulerCurves: []
+  m_PositionCurves: []
+  m_ScaleCurves: []
+  m_FloatCurves:
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: Infinity
+        outSlope: Infinity
+        tangentMode: 103
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1.0166667
+        value: 1
+        inSlope: Infinity
+        outSlope: Infinity
+        tangentMode: 103
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1.7166667
+        value: 0
+        inSlope: Infinity
+        outSlope: Infinity
+        tangentMode: 103
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_FlipX
+    path: 
+    classID: 212
+    script: {fileID: 0}
+  m_PPtrCurves:
+  - curve:
+    - time: 0
+      value: {fileID: 21300000, guid: aa345edab9a5a694d849ebca0ed760c4, type: 3}
+    - time: 0.11666667
+      value: {fileID: 21300000, guid: 25fab9163ccc72045941fe9a1f6d32f6, type: 3}
+    - time: 0.21666667
+      value: {fileID: 21300000, guid: 1db28a0f704d8c34ebbe94c5e2e128a2, type: 3}
+    - time: 0.3
+      value: {fileID: 21300000, guid: 162649b81a6bcf94990a49dbb51dc47e, type: 3}
+    - time: 0.46666667
+      value: {fileID: 21300000, guid: f5bbacc00a566244f8e2ce8fed5ea718, type: 3}
+    - time: 0.5833333
+      value: {fileID: 21300000, guid: 9a0dd3f517110fa48a3ea183b6372749, type: 3}
+    - time: 0.7
+      value: {fileID: 21300000, guid: 73116c77938b7784e9428ed1d3bd340c, type: 3}
+    - time: 0.8
+      value: {fileID: 21300000, guid: 46991420cf3ae254c9d97fc0d2943d29, type: 3}
+    - time: 0.9
+      value: {fileID: 21300000, guid: b8b78feed290f0840a531c5a2c89d262, type: 3}
+    - time: 1
+      value: {fileID: 21300000, guid: 9c7ac6f71dea95b478d1220ee398411a, type: 3}
+    - time: 1.1166667
+      value: {fileID: 21300000, guid: 75b5ef56d1224ba449c285f52694fdc4, type: 3}
+    - time: 1.2333333
+      value: {fileID: 21300000, guid: 1f8b6d00ffb1e9c438375e1edd392ff0, type: 3}
+    - time: 1.4
+      value: {fileID: 21300000, guid: 5a96246393a3da545ab7fc3768e19eed, type: 3}
+    - time: 1.4833333
+      value: {fileID: 21300000, guid: 2c26c2130d806ce4eb1f331c36d40772, type: 3}
+    - time: 1.5833334
+      value: {fileID: 21300000, guid: 2ba76263b30d94f41bc6e684afdfa65f, type: 3}
+    - time: 1.7
+      value: {fileID: 21300000, guid: d297cde4282791a42882e84ddf81782e, type: 3}
+    attribute: m_Sprite
+    path: 
+    classID: 212
+    script: {fileID: 0}
+  m_SampleRate: 60
+  m_WrapMode: 0
+  m_Bounds:
+    m_Center: {x: 0, y: 0, z: 0}
+    m_Extent: {x: 0, y: 0, z: 0}
+  m_ClipBindingConstant:
+    genericBindings:
+    - serializedVersion: 2
+      path: 0
+      attribute: 555744692
+      script: {fileID: 0}
+      typeID: 212
+      customType: 0
+      isPPtrCurve: 0
+    - serializedVersion: 2
+      path: 0
+      attribute: 0
+      script: {fileID: 0}
+      typeID: 212
+      customType: 23
+      isPPtrCurve: 1
+    pptrCurveMapping:
+    - {fileID: 21300000, guid: aa345edab9a5a694d849ebca0ed760c4, type: 3}
+    - {fileID: 21300000, guid: 25fab9163ccc72045941fe9a1f6d32f6, type: 3}
+    - {fileID: 21300000, guid: 1db28a0f704d8c34ebbe94c5e2e128a2, type: 3}
+    - {fileID: 21300000, guid: 162649b81a6bcf94990a49dbb51dc47e, type: 3}
+    - {fileID: 21300000, guid: f5bbacc00a566244f8e2ce8fed5ea718, type: 3}
+    - {fileID: 21300000, guid: 9a0dd3f517110fa48a3ea183b6372749, type: 3}
+    - {fileID: 21300000, guid: 73116c77938b7784e9428ed1d3bd340c, type: 3}
+    - {fileID: 21300000, guid: 46991420cf3ae254c9d97fc0d2943d29, type: 3}
+    - {fileID: 21300000, guid: b8b78feed290f0840a531c5a2c89d262, type: 3}
+    - {fileID: 21300000, guid: 9c7ac6f71dea95b478d1220ee398411a, type: 3}
+    - {fileID: 21300000, guid: 75b5ef56d1224ba449c285f52694fdc4, type: 3}
+    - {fileID: 21300000, guid: 1f8b6d00ffb1e9c438375e1edd392ff0, type: 3}
+    - {fileID: 21300000, guid: 5a96246393a3da545ab7fc3768e19eed, type: 3}
+    - {fileID: 21300000, guid: 2c26c2130d806ce4eb1f331c36d40772, type: 3}
+    - {fileID: 21300000, guid: 2ba76263b30d94f41bc6e684afdfa65f, type: 3}
+    - {fileID: 21300000, guid: d297cde4282791a42882e84ddf81782e, type: 3}
+  m_AnimationClipSettings:
+    serializedVersion: 2
+    m_AdditiveReferencePoseClip: {fileID: 0}
+    m_AdditiveReferencePoseTime: 0
+    m_StartTime: 0
+    m_StopTime: 1.7166667
+    m_OrientationOffsetY: 0
+    m_Level: 0
+    m_CycleOffset: 0
+    m_HasAdditiveReferencePose: 0
+    m_LoopTime: 1
+    m_LoopBlend: 0
+    m_LoopBlendOrientation: 0
+    m_LoopBlendPositionY: 0
+    m_LoopBlendPositionXZ: 0
+    m_KeepOriginalOrientation: 0
+    m_KeepOriginalPositionY: 1
+    m_KeepOriginalPositionXZ: 0
+    m_HeightFromFeet: 0
+    m_Mirror: 0
+  m_EditorCurves:
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: Infinity
+        outSlope: Infinity
+        tangentMode: 103
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1.0166667
+        value: 1
+        inSlope: Infinity
+        outSlope: Infinity
+        tangentMode: 103
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1.7166667
+        value: 0
+        inSlope: Infinity
+        outSlope: Infinity
+        tangentMode: 103
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_FlipX
+    path: 
+    classID: 212
+    script: {fileID: 0}
+  m_EulerEditorCurves: []
+  m_HasGenericRootTransform: 0
+  m_HasMotionFloatCurves: 0
+  m_Events: []

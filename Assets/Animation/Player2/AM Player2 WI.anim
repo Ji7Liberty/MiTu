@@ -1,0 +1,107 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!74 &7400000
+AnimationClip:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: AM Player2 WI
+  serializedVersion: 6
+  m_Legacy: 0
+  m_Compressed: 0
+  m_UseHighQualityCurve: 1
+  m_RotationCurves: []
+  m_CompressedRotationCurves: []
+  m_EulerCurves: []
+  m_PositionCurves: []
+  m_ScaleCurves: []
+  m_FloatCurves: []
+  m_PPtrCurves:
+  - curve:
+    - time: 0
+      value: {fileID: 21300000, guid: b4796ee3310e14e4abd62af924ca862c, type: 3}
+    - time: 0.45
+      value: {fileID: 21300000, guid: 1555e88dc7cd1224ebd82325ac60721b, type: 3}
+    - time: 0.9166667
+      value: {fileID: 21300000, guid: a039a88e1c7ff7340bd16d3fc74efccb, type: 3}
+    - time: 1.3666667
+      value: {fileID: 21300000, guid: 2dcf34946e75ac847b14f96abc04b905, type: 3}
+    - time: 1.8333334
+      value: {fileID: 21300000, guid: 371f6bdd3ec52e5499f209b9bf9075d9, type: 3}
+    - time: 2.3166666
+      value: {fileID: 21300000, guid: 57529761666c21d419cc67efcb665137, type: 3}
+    - time: 2.75
+      value: {fileID: 21300000, guid: b13bbc7ca90372e47b4ebdee03fdff58, type: 3}
+    - time: 3.2
+      value: {fileID: 21300000, guid: 0f7a8603bf8646c43ab02f22a5ec3256, type: 3}
+    - time: 3.6333334
+      value: {fileID: 21300000, guid: 31ba9f0378109654d877f56080e5c9e0, type: 3}
+    - time: 4.116667
+      value: {fileID: 21300000, guid: e5fe5368915beca4ea4372c76ec7cf5e, type: 3}
+    - time: 4.5833335
+      value: {fileID: 21300000, guid: 99e19514d5fa05e468eaba2ccce8d3aa, type: 3}
+    - time: 5.0333333
+      value: {fileID: 21300000, guid: 6be252de7556172489798a32a1fa69c0, type: 3}
+    - time: 5.5
+      value: {fileID: 21300000, guid: fde05c1a410d25948a97d90ababc047c, type: 3}
+    - time: 5.95
+      value: {fileID: 21300000, guid: 1f42f5fc359e99c4990e80f32bc13721, type: 3}
+    attribute: m_Sprite
+    path: 
+    classID: 212
+    script: {fileID: 0}
+  m_SampleRate: 60
+  m_WrapMode: 0
+  m_Bounds:
+    m_Center: {x: 0, y: 0, z: 0}
+    m_Extent: {x: 0, y: 0, z: 0}
+  m_ClipBindingConstant:
+    genericBindings:
+    - serializedVersion: 2
+      path: 0
+      attribute: 0
+      script: {fileID: 0}
+      typeID: 212
+      customType: 23
+      isPPtrCurve: 1
+    pptrCurveMapping:
+    - {fileID: 21300000, guid: b4796ee3310e14e4abd62af924ca862c, type: 3}
+    - {fileID: 21300000, guid: 1555e88dc7cd1224ebd82325ac60721b, type: 3}
+    - {fileID: 21300000, guid: a039a88e1c7ff7340bd16d3fc74efccb, type: 3}
+    - {fileID: 21300000, guid: 2dcf34946e75ac847b14f96abc04b905, type: 3}
+    - {fileID: 21300000, guid: 371f6bdd3ec52e5499f209b9bf9075d9, type: 3}
+    - {fileID: 21300000, guid: 57529761666c21d419cc67efcb665137, type: 3}
+    - {fileID: 21300000, guid: b13bbc7ca90372e47b4ebdee03fdff58, type: 3}
+    - {fileID: 21300000, guid: 0f7a8603bf8646c43ab02f22a5ec3256, type: 3}
+    - {fileID: 21300000, guid: 31ba9f0378109654d877f56080e5c9e0, type: 3}
+    - {fileID: 21300000, guid: e5fe5368915beca4ea4372c76ec7cf5e, type: 3}
+    - {fileID: 21300000, guid: 99e19514d5fa05e468eaba2ccce8d3aa, type: 3}
+    - {fileID: 21300000, guid: 6be252de7556172489798a32a1fa69c0, type: 3}
+    - {fileID: 21300000, guid: fde05c1a410d25948a97d90ababc047c, type: 3}
+    - {fileID: 21300000, guid: 1f42f5fc359e99c4990e80f32bc13721, type: 3}
+  m_AnimationClipSettings:
+    serializedVersion: 2
+    m_AdditiveReferencePoseClip: {fileID: 0}
+    m_AdditiveReferencePoseTime: 0
+    m_StartTime: 0
+    m_StopTime: 5.9666667
+    m_OrientationOffsetY: 0
+    m_Level: 0
+    m_CycleOffset: 0
+    m_HasAdditiveReferencePose: 0
+    m_LoopTime: 1
+    m_LoopBlend: 0
+    m_LoopBlendOrientation: 0
+    m_LoopBlendPositionY: 0
+    m_LoopBlendPositionXZ: 0
+    m_KeepOriginalOrientation: 0
+    m_KeepOriginalPositionY: 1
+    m_KeepOriginalPositionXZ: 0
+    m_HeightFromFeet: 0
+    m_Mirror: 0
+  m_EditorCurves: []
+  m_EulerEditorCurves: []
+  m_HasGenericRootTransform: 0
+  m_HasMotionFloatCurves: 0
+  m_Events: []

@@ -1,0 +1,98 @@
+# Unity cache / IDE generated (root only, avoid excluding Assets subfolders)
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/.idea/
+/.plastic/
+/.vs/
+/.vscode/
+*.csproj
+*.sln
+*.slnx
+.vsconfig
+/ignore.conf
+
+# Auto-generated folder & scene .meta (regenerated on first Unity run)
+/Assets/Animation.meta
+/Assets/Animation/Npc.meta
+/Assets/Animation/Player1.meta
+/Assets/Animation/Player2.meta
+/Assets/Cainos.meta
+/Assets/Cainos/Pixel Art Top Down - Basic.meta
+/Assets/Cainos/Pixel Art Top Down - Basic/Animation.meta
+/Assets/Cainos/Pixel Art Top Down - Basic/Material.meta
+/Assets/Cainos/Pixel Art Top Down - Basic/Prefab.meta
+/Assets/Cainos/Pixel Art Top Down - Basic/Prefab/Plant.meta
+/Assets/Cainos/Pixel Art Top Down - Basic/Prefab/Player.meta
+/Assets/Cainos/Pixel Art Top Down - Basic/Prefab/Props.meta
+/Assets/Cainos/Pixel Art Top Down - Basic/Preset.meta
+/Assets/Cainos/Pixel Art Top Down - Basic/Scene.meta
+/Assets/Cainos/Pixel Art Top Down - Basic/Scene/SC All Props.unity.meta
+/Assets/Cainos/Pixel Art Top Down - Basic/Scene/SC Pixel Art Top Down - Basic.unity.meta
+/Assets/Cainos/Pixel Art Top Down - Basic/Script.meta
+/Assets/Cainos/Pixel Art Top Down - Basic/Shader.meta
+/Assets/Cainos/Pixel Art Top Down - Basic/Texture.meta
+/Assets/Cainos/Pixel Art Top Down - Basic/Tile Palette.meta
+/Assets/Cainos/Pixel Art Top Down - Basic/Tile Palette/Item.meta
+/Assets/Cainos/Pixel Art Top Down - Basic/Tile Palette/N_Shadow.meta
+/Assets/Cainos/Pixel Art Top Down - Basic/Tile Palette/TP Grass.meta
+/Assets/Cainos/Pixel Art Top Down - Basic/Tile Palette/TP Stone Ground.meta
+/Assets/Cainos/Pixel Art Top Down - Basic/Tile Palette/TP Wall.meta
+/Assets/Demigiant.meta
+/Assets/Demigiant/DOTween.meta
+/Assets/Demigiant/DOTween/Editor.meta
+/Assets/Demigiant/DOTween/Editor/Imgs.meta
+/Assets/Demigiant/DOTween/Modules.meta
+/Assets/Demigiant/DOTweenPro Examples.meta
+/Assets/Demigiant/DOTweenPro Examples/DOTweenAnimation_Advanced.unity.meta
+/Assets/Demigiant/DOTweenPro Examples/DOTweenAnimation_Basics.unity.meta
+/Assets/Demigiant/DOTweenPro Examples/DOTweenPath.unity.meta
+/Assets/Demigiant/DOTweenPro Examples/Examples Assets.meta
+/Assets/Demigiant/DOTweenPro.meta
+/Assets/Demigiant/DOTweenPro/Editor.meta
+/Assets/Demigiant/DemiLib.meta
+/Assets/Demigiant/DemiLib/Core.meta
+/Assets/Demigiant/DemiLib/Core/Editor.meta
+/Assets/Demigiant/DemiLib/Core/Editor/Imgs.meta
+/Assets/Demigiant/DemiLib/Core/Editor/Imgs/project.meta
+/Assets/Prefabs.meta
+/Assets/Prefabs/MainStory.meta
+/Assets/Prefabs/NPC.meta
+/Assets/Resources.meta
+/Assets/Resources/Json.meta
+/Assets/Scenes.meta
+/Assets/Scripts.meta
+/Assets/Scripts/Json.meta
+/Assets/Scripts/MainStory1.meta
+/Assets/Scripts/MainStory1/2.meta
+/Assets/Sprites.meta
+/Assets/Sprites/Music.meta
+/Assets/Sprites/test.meta
+/Assets/Sprites/test/1.meta
+/Assets/Sprites/亲情.meta
+/Assets/Sprites/亲情/亲情2.meta
+/Assets/Sprites/亲情/场景.meta
+/Assets/Sprites/亲情/场景/1.meta
+/Assets/Sprites/亲情/场景/1/dad.meta
+/Assets/Sprites/亲情/场景/1/npc1.meta
+/Assets/Sprites/亲情/物.meta
+/Assets/Sprites/亲情/物/物.meta
+/Assets/Sprites/人物动作.meta
+/Assets/Sprites/人物动作/CBI.meta
+/Assets/Sprites/人物动作/CBW.meta
+/Assets/Sprites/人物动作/CFI.meta
+/Assets/Sprites/人物动作/CFW.meta
+/Assets/Sprites/人物动作/CSI.meta
+/Assets/Sprites/人物动作/CSW.meta
+/Assets/Sprites/人物动作/UBI.meta
+/Assets/Sprites/人物动作/UBW.meta
+/Assets/Sprites/人物动作/UFI.meta
+/Assets/Sprites/人物动作/UFW.meta
+/Assets/Sprites/人物动作/USI.meta
+/Assets/Sprites/人物动作/USW.meta
+/Assets/Sprites/植物.meta
+/Assets/Sprites/礼物.meta
